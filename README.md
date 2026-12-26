@@ -6,6 +6,8 @@
 
 *A bilingual (Persian/English) dual-mode PWA for coordinating home patient care — powered by Google Apps Script, Google Sheets, and Google Drive.*
 
+**[مشاهده نسخه زنده (حالت مستقل)](https://artorki.github.io/CareSync/)**
+
 ![Version](https://img.shields.io/badge/Backend-v3.1.0-0d9488)
 ![PWA Cache](https://img.shields.io/badge/PWA_Cache-v3.2-6366f1)
 ![Runtime](https://img.shields.io/badge/Runtime-Google_Apps_Script_V8-4285f4)
